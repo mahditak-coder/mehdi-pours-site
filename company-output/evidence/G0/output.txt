@@ -1,0 +1,15 @@
+deps:0 1.0.0
+public
+public/assets
+public/css
+public/js
+scripts
+src
+src/db
+src/http
+src/lib
+src/service
+test
+test/e2e
+test/integration
+test/unit

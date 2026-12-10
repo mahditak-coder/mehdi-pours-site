@@ -1,0 +1,25 @@
+✔ migrate نسخه ۱ را اعمال می‌کند و idempotent است (155.655834ms)
+✔ CHECK روی project_type مقدار نامعتبر را رد می‌کند (10.747344ms)
+✔ leadsRepo ایجاد، خواندن، صفحه‌بندی و شمارش می‌کند (10.909583ms)
+✔ rateRepo رخدادها را در بازه می‌شمارد و پاکسازی می‌کند (10.00875ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 846.021562
+--- PRAGMA table_info(leads) ---
+0 id INTEGER notnull=0
+1 name TEXT notnull=1
+2 contact TEXT notnull=1
+3 project_type TEXT notnull=1
+4 description TEXT notnull=1
+5 budget TEXT notnull=0
+6 timeline TEXT notnull=0
+7 ip_hash TEXT notnull=0
+8 user_agent TEXT notnull=0
+9 created_at TEXT notnull=1
+journal_mode: wal
+user_version: 1

@@ -1,0 +1,14 @@
+✔ hashIp پایدار است، با salt تغییر می‌کند و IP خام را برنمی‌گرداند (6.015834ms)
+✔ loadConfig پیش‌فرض‌های امن و بدون راز می‌دهد (1.484271ms)
+✔ loadConfig مقادیر محیطی را می‌خواند (0.44849ms)
+✔ loadConfig پورت نامعتبر را رد می‌کند (1.015156ms)
+✔ requestId یکتاست (1.073385ms)
+✔ AppError فیلدهای تایپ‌دار دارد (1.611823ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 503.907969

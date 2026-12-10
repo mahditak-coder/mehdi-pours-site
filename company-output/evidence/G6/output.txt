@@ -1,0 +1,40 @@
+--- node --check public/js/*.mjs ---
+ok public/js/app.mjs
+ok public/js/form.mjs
+ok public/js/icons.mjs
+ok public/js/nav.mjs
+ok public/js/portfolio.mjs
+ok public/js/render.mjs
+ok public/js/reveal.mjs
+ok public/js/theme.mjs
+ok public/js/year.mjs
+--- innerHTML occurrences (expect 0) ---
+public/js/icons.mjs: * ساخت آیکون SVG با DOM API (بدون innerHTML).
+--- rendered DOM counts (Chromium headless, real server) ---
+service-card: 5
+portfolio-card: 6
+faq-item: 6
+skill-group: 5
+process-step: 5
+testimonial-card: 3
+h1: 1
+dir="rtl": 1
+--- JS/CSP errors in Chromium stderr (expect 0) ---
+0
+--- server requests (API/content) ---
+      1 "path":"/"
+      1 "path":"/assets/favicon.svg"
+      1 "path":"/content.json"
+      1 "path":"/css/style.css"
+      1 "path":"/css/tokens.css"
+      1 "path":"/js/app.mjs"
+      1 "path":"/js/form.mjs"
+      1 "path":"/js/icons.mjs"
+      1 "path":"/js/nav.mjs"
+      1 "path":"/js/portfolio.mjs"
+      1 "path":"/js/render.mjs"
+      1 "path":"/js/reveal.mjs"
+      1 "path":"/js/theme-init.js"
+      1 "path":"/js/theme.mjs"
+      1 "path":"/js/year.mjs"
+      1 "path":"/manifest.webmanifest"

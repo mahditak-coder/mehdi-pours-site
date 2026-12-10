@@ -1,0 +1,12 @@
+npm notice run mehdi-pours-site@1.0.0 test:e2e
+npm notice run node test/e2e/smoke.mjs
+PASS  رندر محتوای صفحه اصلی
+PASS  تغییر تم و ذخیره در localStorage
+PASS  ماندن تم پس از بارگذاری مجدد
+PASS  فیلتر نمونه‌کار
+PASS  فرم خالی ارسال نمی‌شود و خطاها نمایش داده می‌شوند
+PASS  ارسال واقعی فرم و ثبت درخواست در DB
+PASS  منوی موبایل باز و با Esc بسته می‌شود
+PASS  بدون اسکرول افقی در ۳۲۰/۷۶۸/۱۴۴۰
+
+8/8 passed

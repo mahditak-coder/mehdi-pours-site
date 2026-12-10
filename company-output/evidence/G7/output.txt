@@ -1,0 +1,45 @@
+--- SEO metadata ---
+<html lang="fa" dir="rtl">
+  <title>مهدی پورس | طراحی سایت، فروشگاه اینترنتی، اپلیکیشن، اتوماسیون و بازی</title>
+  <meta name="description" content="سایت معرفی شخصی مهدی پورس؛ طراح و توسعه‌دهنده وب، اپلیکیشن و بازی. طراحی سایت، فروشگاه اینترنتی، اپلیکیشن، اتوماسیون و توسعه بازی با مشاوره رایگان.">
+  <meta property="og:title" content="مهدی پورس | طراح و توسعه‌دهنده وب، اپ و بازی">
+  <meta property="og:image" content="/assets/og-image.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script type="application/ld+json">
+            <textarea id="description" name="description" rows="5" minlength="10" maxlength="2000" required aria-describedby="description-error description-hint"></textarea>
+--- a11y hooks ---
+      1 aria-describedby="budget-error"
+      1 aria-describedby="contact-error contact-hint"
+      1 aria-describedby="description-error description-hint"
+      1 aria-describedby="name-error"
+      1 aria-describedby="privacy-error"
+      1 aria-describedby="projectType-error"
+      1 aria-describedby="timeline-error"
+      1 aria-expanded="false"
+      1 aria-label="باز کردن منو"
+      1 aria-label="بازگشت به بالا"
+      1 aria-label="تغییر حالت روشن/تیره"
+      1 aria-label="خلاصه تخصص‌ها"
+      1 aria-label="فیلتر نمونه‌کار"
+      1 aria-label="لینک‌های فوتر"
+      2 aria-label="مهدی پورس — خانه"
+      1 aria-label="ناوبری اصلی"
+      8 aria-live="polite"
+      1 skip-link
+--- privacy/a11y in JS ---
+public/js/form.mjs
+public/js/icons.mjs
+public/js/nav.mjs
+public/js/portfolio.mjs
+public/js/theme.mjs
+--- heading structure ---
+      1 <h1>
+      8 <h2 
+      2 <h2>
+      1 <h3>
+--- screenshots ---
+-rw-------. 1 u0_a356 u0_a356 208241 Dec 10 10:18 company-output/evidence/G7/home-1440.png
+-rw-------. 1 u0_a356 u0_a356 136741 Dec 10 10:18 company-output/evidence/G7/home-320.png
+-rw-------. 1 u0_a356 u0_a356 217070 Dec 10 10:18 company-output/evidence/G7/home-768.png
+--- Lighthouse ---
+NOT TESTED: lighthouse در محیط موجود نیست

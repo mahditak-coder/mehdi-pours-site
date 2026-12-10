@@ -1,0 +1,69 @@
+{
+  "project": "item-1b4eb6",
+  "product": "mehdi-pours-site",
+  "productName": "سایت معرفی شخصی و فریلنسری مهدی پورس",
+  "version": "1.0.0",
+  "stage": "delivery",
+  "role": "release_manager",
+  "checkedAt": "2026-12-10",
+  "gate": "delivery_manifest",
+  "status": "PASS",
+  "decision": {
+    "localDelivery": "GO",
+    "publicLaunch": "NO-GO",
+    "reason": "بسته سالم، هش‌شده و روی خود آرشیو تست شده است؛ اما دامنه/میزبان، اطلاعات تماس واقعی و محتوای واقعی (نمونه‌کار، نظر، عکس، رزومه) نیاز به تأیید مهدی پورس دارد."
+  },
+  "environment": {
+    "node": "v26.14.0",
+    "platform": "Termux/Android"
+  },
+  "artifacts": [
+    {
+      "file": "delivery/mehdi-pours-site-v1.0.0.tar.gz",
+      "bytes": 634963,
+      "sha256": "9f488c83397e2d5e6294646a92a6dad83925a2562d1b9606fc3362e29a390e4f"
+    },
+    {
+      "file": "dist/mehdi-pours-site-1.0.0.tgz",
+      "bytes": 638604,
+      "sha256": "09ba953490597453d0a1b7d21a3efae0ea4348a4beb46c9c1330e4f6eef20ee6"
+    }
+  ],
+  "checks": {
+    "sha256sum_check": { "checked": 2, "ok": 2, "failed": 0 },
+    "manifest_files": 71,
+    "manifest_hashes_valid": true,
+    "archive_entries": 87,
+    "forbidden_entries": 0,
+    "extracted_files_verified": 71,
+    "extracted_files_mismatched": 0,
+    "extracted_files_missing": 0,
+    "extracted_files_unlisted": 0,
+    "npm_test": { "tests": 45, "pass": 45, "fail": 0, "exit": 0 },
+    "e2e": { "checks": 8, "pass": 8, "fail": 0, "exit": 0 },
+    "runtime_smoke": {
+      "get_home": 200,
+      "get_content_json": 200,
+      "post_lead_valid": 201,
+      "admin_total": 1,
+      "sqlite_rows": 1
+    },
+    "gate_g11": "PASS"
+  },
+  "blocked": [
+    { "id": "REV-06", "reason": "اطلاعات تماس واقعی، نمونه‌کار/نظر واقعی، عکس و resume.pdf نیاز به ورودی مالک دارد" },
+    { "id": "REV-07", "reason": "دامنه، میزبان، HTTPS و canonical/og:url نیاز به تصمیم مالک دارد" }
+  ],
+  "notTested": [
+    "Lighthouse (چهار دسته)",
+    "axe (دسترس‌پذیری)",
+    "Firefox / Safari",
+    "دستگاه واقعی"
+  ],
+  "notDone": [
+    "امضای دیجیتال بسته (GPG/Sigstore)",
+    "قالب قرارداد/فاکتور",
+    "فونت فارسی Vazirmatn.woff2 (اختیاری)"
+  ],
+  "evidenceDir": "company-output/evidence/G11"
+}

@@ -1,0 +1,7 @@
+# runtime smoke on extracted delivery package
+# 2026-12-10T08:02:34Z | node v26.14.0 | Linux
+GET / -> 200
+GET /content.json -> 200
+POST /api/leads -> 201
+GET /api/leads (admin) -> {"ok":true,"total":1,"items":[{"id":1,"name":"تست تحویل","contact":"09120000000","project_type":"web-design","description":"تست واقعی مرحله تحویل نهایی","budget":null,"timeline":null,"created_at":"2026-12-10 08:02:36"}]}
+sqlite rows: 1

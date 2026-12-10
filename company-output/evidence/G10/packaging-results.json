@@ -1,0 +1,56 @@
+{
+  "project": "item-1b4eb6",
+  "product": "mehdi-pours-site",
+  "version": "1.0.0",
+  "stage": "packaging",
+  "role": "release_manager",
+  "checkedAt": "2026-12-10",
+  "gate": "package_hashed",
+  "status": "PASS",
+  "environment": {
+    "node": "v26.14.0",
+    "chromium": "158.0.8127.107",
+    "platform": "Termux/Android"
+  },
+  "artifacts": [
+    {
+      "file": "delivery/mehdi-pours-site-v1.0.0.tar.gz",
+      "bytes": 634963,
+      "sha256": "9f488c83397e2d5e6294646a92a6dad83925a2562d1b9606fc3362e29a390e4f"
+    },
+    {
+      "file": "dist/mehdi-pours-site-1.0.0.tgz",
+      "bytes": 638604,
+      "sha256": "09ba953490597453d0a1b7d21a3efae0ea4348a4beb46c9c1330e4f6eef20ee6"
+    }
+  ],
+  "checks": {
+    "npm_test": { "tests": 45, "pass": 45, "fail": 0, "exit": 0 },
+    "e2e": { "checks": 8, "pass": 8, "fail": 0, "exit": 0 },
+    "archive_entries": 87,
+    "forbidden_entries": 0,
+    "checksums_verified": 2,
+    "manifest_files": 71,
+    "manifest_hashes_valid": true,
+    "extracted_files_verified": 71,
+    "extracted_files_mismatched": 0,
+    "extracted_files_missing": 0
+  },
+  "blocked": [
+    { "id": "REV-06", "reason": "اطلاعات تماس، نمونه‌کار/نظر واقعی، عکس و resume.pdf نیاز به ورودی مالک دارد" },
+    { "id": "REV-07", "reason": "دامنه، میزبان، canonical و og:url مطلق نیاز به تصمیم مالک دارد" }
+  ],
+  "notTested": [
+    { "item": "Lighthouse", "reason": "ابزار در محیط نصب نیست" },
+    { "item": "axe / Firefox / Safari / دستگاه واقعی", "reason": "ابزار یا مرورگر در دسترس نیست" },
+    { "item": "امضای دیجیتال بسته", "reason": "کلید امضا در محیط وجود ندارد" }
+  ],
+  "evidence": [
+    "delivery/SHA256SUMS",
+    "delivery-manifest.json",
+    "company-output/evidence/G10/npm-test.log",
+    "company-output/evidence/G10/e2e.log",
+    "company-output/evidence/G10/tar-list.txt",
+    "company-output/evidence/G10/manifest-verify.txt"
+  ]
+}

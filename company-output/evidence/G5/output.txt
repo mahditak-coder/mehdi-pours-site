@@ -1,0 +1,21 @@
+content.json ok
+--- anchors ---
+id="about"
+id="contact"
+id="faq"
+id="home"
+id="portfolio"
+id="process"
+id="services"
+id="skills"
+id="testimonials"
+--- rtl / lang counts ---
+dir="rtl": 1
+lang="fa": 1
+--- privacy/404 ---
+public/privacy.html ok
+public/404.html ok
+--- assets ---
+public/assets/favicon.svg ok
+public/assets/og-image.svg ok
+public/manifest.webmanifest ok

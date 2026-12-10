@@ -1,0 +1,41 @@
+{
+  "round": "testing re-run",
+  "project": "item-1b4eb6",
+  "environment": {
+    "node": "v26.14.0",
+    "platform": "Termux/Android",
+    "chromium": "available (chromium-browser)",
+    "dependencies": 0
+  },
+  "unitIntegration": {
+    "command": "node --test test/unit test/integration",
+    "tests": 46,
+    "passes": 46,
+    "failures": 0,
+    "exitCode": 0,
+    "log": "company-output/evidence/G8/unit-integration.log"
+  },
+  "e2e": {
+    "command": "node test/e2e/smoke.mjs",
+    "checks": 9,
+    "passes": 9,
+    "failures": 0,
+    "exitCode": 0,
+    "log": "company-output/evidence/G8/e2e.log"
+  },
+  "totalChecks": 55,
+  "totalFailures": 0,
+  "screenshots": [
+    "company-output/evidence/G8/home-320.png",
+    "company-output/evidence/G8/home-768.png",
+    "company-output/evidence/G8/home-1440.png"
+  ],
+  "notTested": [
+    { "item": "Lighthouse (چهار دسته موبایل)", "reason": "ابزار lighthouse در این محیط نصب نیست (command -v lighthouse خالی بود)" },
+    { "item": "Firefox / Safari / دستگاه واقعی", "reason": "فقط Chromium headless در دسترس است" },
+    { "item": "ابزار خودکار دسترسی‌پذیری (axe)", "reason": "نصب نیست؛ فقط بررسی ساختاری HTML انجام شد" },
+    { "item": "فرم رزومه (FR-17)", "reason": "BLOCKED: فایل resume.pdf توسط مالک محصول تأمین نشده" },
+    { "item": "اطلاعات تماس و دامنه واقعی", "reason": "BLOCKED: مقادیر TODO تا تأیید مهدی پورس" },
+    { "item": "فونت Vazirmatn محلی", "reason": "فایل فونت موجود نیست؛ fallback سیستم استفاده می‌شود" }
+  ]
+}
