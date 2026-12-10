@@ -1,0 +1,209 @@
+{
+  "profile": {
+    "name": "Mehdi Pours",
+    "title": "Web, App and Game Designer & Developer",
+    "tagline": "From idea to product: websites, stores, apps, automation and games; from consulting to delivery and support.",
+    "avatarInitials": "MP",
+    "about": [
+      "I am Mehdi Pours, a multi-disciplinary designer and developer who takes businesses from an idea to a digital product.",
+      "I work across five areas: web design, e-commerce, apps, automation, and game design and development.",
+      "I start by understanding the real need, continue with clear specifications, and finish with documented delivery and support: direct contact with the maker, no middleman."
+    ],
+    "contacts": {
+      "phone": "TODO",
+      "whatsapp": "TODO",
+      "email": "TODO",
+      "telegram": "TODO",
+      "github": "TODO",
+      "linkedin": "TODO"
+    }
+  },
+  "services": [
+    {
+      "id": "web-design",
+      "icon": "web",
+      "title": "Web Design",
+      "description": "Personal, corporate, landing and portfolio sites; fast, mobile-friendly and ready to grow.",
+      "tags": ["wordpress", "custom", "seo", "speed"]
+    },
+    {
+      "id": "ecommerce",
+      "icon": "shop",
+      "title": "Online Store",
+      "description": "Store setup and growth with payment gateways, inventory management and a smooth buying experience.",
+      "tags": ["woocommerce", "payment-gateway", "inventory"]
+    },
+    {
+      "id": "mobile-app",
+      "icon": "app",
+      "title": "Applications",
+      "description": "Mobile and web apps; from interface and user experience to API and release.",
+      "tags": ["android", "pwa", "api"]
+    },
+    {
+      "id": "automation",
+      "icon": "automation",
+      "title": "Automation",
+      "description": "Bots, service integrations, and turning repetitive manual work into automated flows.",
+      "tags": ["telegram-bot", "workflow", "scraping", "integration"]
+    },
+    {
+      "id": "game-dev",
+      "icon": "game",
+      "title": "Game Design & Development",
+      "description": "Mobile and indie games; from concept, mechanics and art to implementation and release.",
+      "tags": ["game-design", "unity", "assets", "mobile-game"]
+    }
+  ],
+  "skills": {
+    "web": ["HTML", "CSS", "JavaScript", "Node.js", "WordPress", "WooCommerce"],
+    "app": ["Android", "PWA", "REST API"],
+    "automation": ["Python", "Node.js", "Telegram bot", "API integration"],
+    "game": ["Unity", "Game design", "Art assets"],
+    "tools": ["Git", "Linux", "SQLite"]
+  },
+  "portfolio": [
+    {
+      "id": "p1",
+      "title": "Architecture studio website",
+      "category": "web",
+      "categoryLabel": "Website",
+      "summary": "Problem: weak online presence. Solution: a fast landing page with a project gallery. Result: consultation requests.",
+      "tech": ["HTML", "CSS", "Node.js"],
+      "demo": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "p2",
+      "title": "Home appliances store",
+      "category": "shop",
+      "categoryLabel": "Store",
+      "summary": "Problem: in-person sales only. Solution: a store with payment gateway and inventory. Result: online orders.",
+      "tech": ["WooCommerce", "PHP"],
+      "demo": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "p3",
+      "title": "Order management app",
+      "category": "app",
+      "categoryLabel": "App",
+      "summary": "Problem: manual order tracking. Solution: a PWA connected to an API. Result: saved time.",
+      "tech": ["PWA", "REST API"],
+      "demo": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "p4",
+      "title": "Telegram daily report bot",
+      "category": "automation",
+      "categoryLabel": "Automation",
+      "summary": "Problem: manual statistics gathering. Solution: a scheduled bot. Result: an automatic daily report.",
+      "tech": ["Node.js", "Telegram Bot API"],
+      "demo": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "p5",
+      "title": "Mobile puzzle game",
+      "category": "game",
+      "categoryLabel": "Game",
+      "summary": "Problem: a game idea with no build. Solution: a prototype with simple mechanics. Result: a playable demo.",
+      "tech": ["Unity", "C#"],
+      "demo": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "p6",
+      "title": "Sales automation dashboard",
+      "category": "web",
+      "categoryLabel": "Website",
+      "summary": "Problem: scattered tools. Solution: one unified dashboard. Result: a complete view of sales.",
+      "tech": ["JavaScript", "SQLite", "Node.js"],
+      "demo": "",
+      "isPlaceholder": true
+    }
+  ],
+  "process": [
+    {
+      "step": 1,
+      "title": "Consulting and discovery",
+      "description": "A short conversation about the goal, audience and constraints.",
+      "deliverable": "Needs summary and initial proposal"
+    },
+    {
+      "step": 2,
+      "title": "Specification and agreement",
+      "description": "Scope, schedule and cost become explicit.",
+      "deliverable": "Specification document and contract"
+    },
+    {
+      "step": 3,
+      "title": "Design (UX/UI)",
+      "description": "The user flow and the visual interface are designed.",
+      "deliverable": "Design mockups for approval"
+    },
+    {
+      "step": 4,
+      "title": "Development and testing",
+      "description": "Implementation, real testing and fixes until the result is stable.",
+      "deliverable": "A runnable version"
+    },
+    {
+      "step": 5,
+      "title": "Delivery and support",
+      "description": "Documented delivery, a short training, and post-delivery support.",
+      "deliverable": "Code, guide and a support period"
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "Sample text: a real client testimonial will appear here after a project; this is currently a design placeholder.",
+      "name": "Sample testimonial 1",
+      "role": "Store owner",
+      "isPlaceholder": true
+    },
+    {
+      "text": "Sample text: about direct communication, transparent stages and delivery quality; placeholder for a real testimonial.",
+      "name": "Sample testimonial 2",
+      "role": "Startup",
+      "isPlaceholder": true
+    },
+    {
+      "text": "Sample text: about collaborating on game design; placeholder for a real testimonial.",
+      "name": "Sample testimonial 3",
+      "role": "Game studio",
+      "isPlaceholder": true
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does it take?",
+      "a": "It depends on the project; a presentation site usually takes a few days to two weeks, a store or an app longer. An exact schedule is announced after the project specification."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Each project is priced from its specification; the initial consultation is free. The budget ranges in the form only help estimate the scope."
+    },
+    {
+      "q": "How do we pay?",
+      "a": "With a contract and milestone payments: a deposit at the start and settlement after each agreed milestone is delivered."
+    },
+    {
+      "q": "Do you provide support?",
+      "a": "Yes; the support period after delivery is defined in the contract."
+    },
+    {
+      "q": "Do you have real portfolio items?",
+      "a": "Portfolio cards are currently marked \"sample\" until real projects are approved and replace them."
+    },
+    {
+      "q": "Do you work outside Iran?",
+      "a": "That is not confirmed yet. This site now has a full English version, so international clients can read it."
+    }
+  ],
+  "seo": {
+    "title": "Mehdi Pours | Web, App, Automation and Game Design & Development",
+    "description": "Personal site of Mehdi Pours, web, app and game designer and developer. Web design, online store, apps, automation and game development with a free consultation."
+  }
+}

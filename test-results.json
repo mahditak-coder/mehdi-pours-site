@@ -1,0 +1,12 @@
+{
+  "command": "npm test --silent",
+  "kind": "node-package",
+  "exitCode": 0,
+  "timedOut": false,
+  "ranAt": "2026-12-10T11:16:22.750Z",
+  "finishedAt": "2026-12-10T11:16:25.867Z",
+  "ok": true,
+  "tests": 55,
+  "passes": 55,
+  "failures": 0
+}

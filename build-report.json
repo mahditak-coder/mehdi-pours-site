@@ -1,0 +1,11 @@
+{
+  "builtAt": "2026-12-10T07:51:04.061Z",
+  "command": "npm pack --silent -> dist/mehdi-pours-site-1.0.0.tgz",
+  "artifacts": [
+    {
+      "file": "dist/mehdi-pours-site-1.0.0.tgz",
+      "sha256": "09ba953490597453d0a1b7d21a3efae0ea4348a4beb46c9c1330e4f6eef20ee6",
+      "bytes": 638604
+    }
+  ]
+}

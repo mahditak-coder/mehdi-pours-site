@@ -1,0 +1,19 @@
+{
+  "name": "mehdi-pours-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "سایت معرفی شخصی و فریلنسری مهدی پورس — بدون وابستگی خارجی",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/unit test/integration",
+    "test:unit": "node --test test/unit",
+    "test:integration": "node --test test/integration",
+    "test:e2e": "node test/e2e/smoke.mjs",
+    "export:leads": "node scripts/export-leads.mjs",
+    "purge:leads": "node scripts/purge-leads.mjs"
+  }
+}

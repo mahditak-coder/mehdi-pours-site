@@ -1,0 +1,455 @@
+{
+  "project": "mehdi-pours-site",
+  "projectId": "item-1b4eb6",
+  "product": "سایت معرفی شخصی و فریلنسری مهدی پورس",
+  "version": "1.0.0",
+  "createdAt": "2026-12-10T07:53:43.285Z",
+  "preparedBy": "release_manager",
+  "stage": "delivery",
+  "artifacts": [
+    {
+      "file": "delivery/mehdi-pours-site-v1.0.0.tar.gz",
+      "bytes": 634963,
+      "sha256": "9f488c83397e2d5e6294646a92a6dad83925a2562d1b9606fc3362e29a390e4f",
+      "note": "بسته تحویل تمیز: کد، public، تست، اسکریپت‌ها و اسناد، بدون data/ و company-output/"
+    },
+    {
+      "file": "dist/mehdi-pours-site-1.0.0.tgz",
+      "bytes": 638604,
+      "sha256": "09ba953490597453d0a1b7d21a3efae0ea4348a4beb46c9c1330e4f6eef20ee6",
+      "note": "خروجی npm pack مرحله build (برای توزیع داخلی؛ شامل مستندات company-output است)"
+    }
+  ],
+  "files": [
+    {
+      "path": "mehdi-pours-site-1.0.0/.gitignore",
+      "bytes": 78,
+      "sha256": "6f3c36ea49fbe3a0b3e68acdb31aa8d03a7c2dc3ebba73118d88f968da59e6a5"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/architecture.md",
+      "bytes": 35185,
+      "sha256": "d9f1baaed24ba9ab664efade51e728df7559596e41e31045f872a6cd163b601b"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/build.md",
+      "bytes": 289,
+      "sha256": "ae1bfb10d56b886bb7da8a74ae0da63dbeb07e17440df959e2b3ffdaa50c5088"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/competitors.md",
+      "bytes": 19410,
+      "sha256": "be221a87e1873e55f0d49f2a30f6f4175cdce9da8c730b5fd29f31a9c15bd834"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/development.md",
+      "bytes": 11658,
+      "sha256": "2b3e8d25e4347825bed7477ff4da556ecac509a8e085dd88a8da79d2dc4a16c7"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/feasibility.md",
+      "bytes": 12428,
+      "sha256": "06f9c5a69e23636746c0486b3d2e1be09a94b69020c733044ae50e1e1b1f8110"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/fixes.md",
+      "bytes": 11019,
+      "sha256": "a651ec318b91eab530c129a52411012251ad71f98ac8d2c2c7a814edd14aa188"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/market-research.md",
+      "bytes": 13350,
+      "sha256": "9e1f65537b486dc071ccb7fcec2367ee6b7bf6ea7a22155570b4de0cf3793ba9"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/needs.md",
+      "bytes": 11419,
+      "sha256": "f75371d56f44e9dd5fae0e5200f3c09caf3336d329bbb69369ace953ca75697e"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/plan.md",
+      "bytes": 32618,
+      "sha256": "422a1ab4f1f7b7c2f8e48e156f572639232c0928ef3b45805b6d9da558202723"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/product-spec.md",
+      "bytes": 24386,
+      "sha256": "9d167e3425c10aa5d49c1d7072a608bd5dd68db2b73d60394e6a0d378c7fafac"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/request.md",
+      "bytes": 398,
+      "sha256": "54544935378011d6afbb10692ad523a27b0597600cd1956b37c91deb6762eb57"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/review.md",
+      "bytes": 12824,
+      "sha256": "78cec70ee2832ece7625f36255da8dd12ea2409f52720f80b96b6635faddc84f"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/docs/test-report.md",
+      "bytes": 9431,
+      "sha256": "fb55dcb8e6d0473716231561e235881a516c20444da539487e3a4982de0464f7"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/package.json",
+      "bytes": 613,
+      "sha256": "e5dde7805324f462c0cacbc906de86d0f5a58d8ca04321bb561a52944012c350"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/404.html",
+      "bytes": 1233,
+      "sha256": "97c381364181e11aa21b2781d4d4d1256a5145608754477c40243e9ae0c5b0f6"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/assets/apple-touch-icon.png",
+      "bytes": 8982,
+      "sha256": "94852db5b9a9b25239d5161516df942eed599f4149969ba4a1de9f35436f177e"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/assets/favicon-32.png",
+      "bytes": 979,
+      "sha256": "e71baddbb7293939d2f7eb6f7442f22a4f0ec95dbad9811fdc240165134c9b18"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/assets/favicon.svg",
+      "bytes": 498,
+      "sha256": "5bb2f2df0768f7d76ad074ee60fa5b5894f56cc0d173b3f6fd934c7c3c0cdba9"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/assets/icon-192.png",
+      "bytes": 10110,
+      "sha256": "1dbc39173b199bc1e45174e52b5924f2e78900552504ef146f261654f44024b1"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/assets/icon-512.png",
+      "bytes": 88517,
+      "sha256": "779f60d38f9f7cb2fd548226a0b3855ec108c21d1275222e90d2e5830b838f40"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/assets/og-image.png",
+      "bytes": 426562,
+      "sha256": "9d0234623089598f1daa0a0e529fe66910dc47d7298fa756bdac10f795c879c8"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/assets/og-image.svg",
+      "bytes": 1865,
+      "sha256": "bbbc0c8f3946abea9912e89b6a7d4040e834f6934421851ee86ea33aa7195f2d"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/content.json",
+      "bytes": 9715,
+      "sha256": "1dbfdbfdd54f596493016e5d2c6d32fb4053bf510650c33d2668507e19c0f9f8"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/css/style.css",
+      "bytes": 29504,
+      "sha256": "edbe974422b9ff3ffaadb81afc3eeabf4e795dce022dff2a4d09e782a8f9988b"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/css/tokens.css",
+      "bytes": 2316,
+      "sha256": "bfdfac125f8a92acf7afcff96203cbe03566e5f8eb063e00058ebc86222bedb4"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/index.html",
+      "bytes": 21191,
+      "sha256": "97c3f2e496166bdebd5fa2ab7c28e3bf638626cb21f00fc7fc269b398e755380"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/app.mjs",
+      "bytes": 360,
+      "sha256": "41d5878934c56296782e26ac6c1f2de3705f888bdbffabcd12fca7e80b0e9ae2"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/form.mjs",
+      "bytes": 5346,
+      "sha256": "a429a1580430a3e1af38ca587cf93e72e5df805edde8f83942ddf29e71d2dbb9"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/icons.mjs",
+      "bytes": 1490,
+      "sha256": "0d8381192006da6142fc77fbb599f1a493eb5f436ab745df2f12e3f71aec0eef"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/nav.mjs",
+      "bytes": 2437,
+      "sha256": "56e6c1164449a1a553c1c532286f8c022cdee6f387a1cd5665a62f9a6d290fd2"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/portfolio.mjs",
+      "bytes": 786,
+      "sha256": "60b2af710062d1e6128c0b0e7912a6105aa480ed0852d5d5ffc68bf64017073f"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/render.mjs",
+      "bytes": 8356,
+      "sha256": "f86b020c32fc815ddf54ad342c3e87bda94216502595031d906e3dc8480e8b1f"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/reveal.mjs",
+      "bytes": 1047,
+      "sha256": "911042f3cc1f98f4cd5714ff75841ca1ce5f208f3ef6387af7ebfd10e22075c6"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/theme-init.js",
+      "bytes": 561,
+      "sha256": "221a697e2914dabdaa780057d9742923e3687c92e287e503c776f60112ac517c"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/theme.mjs",
+      "bytes": 1410,
+      "sha256": "9d7f83900cdebb95e7ef811e7f8b6cc756d5209027a23dd67f223e9bd9fa0830"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/js/year.mjs",
+      "bytes": 205,
+      "sha256": "495b282726b14885bc862381e4f0a2eab94da6db59f7fa0cd31c97e709de37e7"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/manifest.webmanifest",
+      "bytes": 659,
+      "sha256": "965eab98654dfc415fa5a13166675c0b7ff76a9d3b67c252c90b3ea02bece49d"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/public/privacy.html",
+      "bytes": 4303,
+      "sha256": "257ce7e01e36828bdb427a6273fb20c405d3afdef5cbc9b608efea9b8c7bb710"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/README.md",
+      "bytes": 6846,
+      "sha256": "4b4ec824184f39cdc61b0fabb1e9442bcdf36f0673b7711463f5eda3ff2eff3a"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/scripts/export-leads.mjs",
+      "bytes": 2932,
+      "sha256": "ce3690fccaad3cdad4cff7cdd83694c7061fc25eb5eb39038b8e8b07ad584109"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/scripts/purge-leads.mjs",
+      "bytes": 2590,
+      "sha256": "4d988c00c66990c996cd114e6ee92ffbba92aa9cc8b35dea346a3100eb6eeae5"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/app.mjs",
+      "bytes": 5011,
+      "sha256": "1e19e25980d1f68a75aacfc468319b9244386e8920008c8084d21cf3e39eb0ad"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/db/connection.mjs",
+      "bytes": 977,
+      "sha256": "2e1a944c1b869683ee2ae1843033014118b05d326827c8df8753f95c013c4ad2"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/db/leads-repo.mjs",
+      "bytes": 2452,
+      "sha256": "132f0222d0f86694d413e02b7b0f21844e68344edca1a01121ead41c7deafa2b"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/db/rate-repo.mjs",
+      "bytes": 1001,
+      "sha256": "b9d5b373cc1d5fb807ff04ab505ba5c80732c62118c5e4f1f3b5eeeb5d260b9a"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/db/schema.mjs",
+      "bytes": 1437,
+      "sha256": "a03af4787711435c3e104768b60dd228d01c90cb97d3174bbc80b9a4b9d86d8d"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/http/api-leads.mjs",
+      "bytes": 4667,
+      "sha256": "a6c08a94200fa130c4ab533fb62cd510387e269e144899854f651784bbae4b64"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/http/body.mjs",
+      "bytes": 2154,
+      "sha256": "ba908e557af85a60414c724d5b795aa9d05f550545fbae50b4bcfcc71443f03a"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/http/context.mjs",
+      "bytes": 798,
+      "sha256": "14b3bd7f768ae6e13060e8a92425601d01e3d44c775d46692489e760713fc197"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/http/respond.mjs",
+      "bytes": 1791,
+      "sha256": "1e4a724d1e9c5a0ebee87c68bea1764b0162cae4e9c6b9f721fdcccc06f173a4"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/http/router.mjs",
+      "bytes": 1317,
+      "sha256": "79d7fbe78e0e78104f9c95f1c6c429f25a898bc039c5d37513f74d666747289c"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/http/static.mjs",
+      "bytes": 2439,
+      "sha256": "fc2455f84dfb41834a77ea824eef1a5c4667f3510fe3affcd07841dd777049b7"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/lib/config.mjs",
+      "bytes": 1571,
+      "sha256": "0334461213171515e01a2260fe5eb428d55276bd8d653f07d2f75d57f8e70a76"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/lib/constants.mjs",
+      "bytes": 963,
+      "sha256": "62d4a67e2877f7f6a366802f1151457bc48a1c0630dbffa16279c8543a06d06e"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/lib/errors.mjs",
+      "bytes": 749,
+      "sha256": "e3143aba22ff8316f920e97ca291e5626a33c4f5288cc76848ccf1bcfd6c9f9b"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/lib/ids.mjs",
+      "bytes": 171,
+      "sha256": "e7e3b246db164f4f05a862edb5b4b67080501e44042ac1af183560bf202638ab"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/lib/ip.mjs",
+      "bytes": 297,
+      "sha256": "933a85418dbb0e7a609f25715237657a07413bef6f56d751a53042516c136ebb"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/lib/logger.mjs",
+      "bytes": 750,
+      "sha256": "172829176855c740726098efa2c122a75fbf81df1b72b67480b92e4a06dd39cb"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/server.mjs",
+      "bytes": 1230,
+      "sha256": "6f505eb3438fc212ffb99e914e894fc58f5b734d02199c0d2fabcd1fe6eb9be6"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/service/content-loader.mjs",
+      "bytes": 1524,
+      "sha256": "d8b810e35d5d655c9dc2ba1ad86823f34c68c71c7d08458e305e0f9b4d84a99a"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/service/lead-service.mjs",
+      "bytes": 4166,
+      "sha256": "e70c5aa8f40bf84887b2d24657400765c2ad987f388c78c96533d07372bb295d"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/service/rate-limiter.mjs",
+      "bytes": 930,
+      "sha256": "f1c40931fcdc56efb12ed9b74fa14fbd30b4d8e15bdb8e65031e99877231d2b3"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/src/service/validators.mjs",
+      "bytes": 2734,
+      "sha256": "b2f31760f9df799c9f061c07d4f1b51f8aabc25889ffacc53ccd6865c24aca9a"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/test/e2e/smoke.mjs",
+      "bytes": 13844,
+      "sha256": "8a6a75afa7af7a0efc03432949d8177cdb3d18930209f568b98417197d4f5ae5"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/test/integration/api-leads.test.mjs",
+      "bytes": 11418,
+      "sha256": "586482ce4292f6552d62e84dc7acede2e7884e75006722cce706c1a68084935f"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/test/unit/content-loader.test.mjs",
+      "bytes": 1580,
+      "sha256": "fc1073767c28e4982ccfb6794ce1a64e59f146b11d08ec2485d3dbb2fba882f5"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/test/unit/db.test.mjs",
+      "bytes": 3772,
+      "sha256": "8fd3b2328d87a88247a53239407d812f80dd32a52d458d01985cf54d9f79b7e4"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/test/unit/lib.test.mjs",
+      "bytes": 2540,
+      "sha256": "1a1bb281c71c522eecdac06e4129dc6be230984b9878e5cbcca175c46d1b1304"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/test/unit/rate-limiter.test.mjs",
+      "bytes": 1365,
+      "sha256": "99d793a4ca205e5760ac9720896dcb435caf2e04e9e727c20cf1a50e9993f142"
+    },
+    {
+      "path": "mehdi-pours-site-1.0.0/test/unit/validators.test.mjs",
+      "bytes": 3104,
+      "sha256": "4a6d7795c634231bdb85769c06aabf4f1d66e1f801054b1f2f63ecc4b64edd37"
+    }
+  ],
+  "verify": {
+    "checksums": "cd delivery && sha256sum -c SHA256SUMS",
+    "manifest": "node -e \"const m=require(\\\"./delivery-manifest.json\\\"); console.log(m.files.length, m.files.every(f=>/^[a-f0-9]{64}$/.test(f.sha256)))\"",
+    "extract": "tar -xzf delivery/mehdi-pours-site-v1.0.0.tar.gz -C <dir>"
+  },
+  "deliveredAt": "2026-12-10T08:02:50.862Z",
+  "release": {
+    "version": "1.0.0",
+    "decision": {
+      "localDelivery": "GO",
+      "publicLaunch": "NO-GO"
+    },
+    "reason": "بسته سالم، هش‌شده و روی خود آرشیو تست شده است؛ اما دامنه/میزبان، اطلاعات تماس واقعی و محتوای واقعی نیاز به تأیید مالک دارد.",
+    "gate": "delivery_manifest",
+    "gateStatus": "PASS",
+    "verifiedAt": "2026-12-10T08:02:50.862Z",
+    "verification": {
+      "sha256sum_ok": 2,
+      "manifestFiles": 71,
+      "extractedVerified": 71,
+      "extractedMismatched": 0,
+      "extractedMissing": 0,
+      "npmTest": {
+        "tests": 45,
+        "pass": 45,
+        "fail": 0
+      },
+      "e2e": {
+        "checks": 8,
+        "pass": 8,
+        "fail": 0
+      },
+      "runtimeSmoke": {
+        "getHome": 200,
+        "postLead": 201,
+        "sqliteRows": 1
+      }
+    },
+    "blocked": [
+      "REV-06",
+      "REV-07"
+    ],
+    "notTested": [
+      "Lighthouse",
+      "axe",
+      "Firefox/Safari",
+      "دستگاه واقعی"
+    ],
+    "notDone": [
+      "امضای دیجیتال بسته (GPG/Sigstore)",
+      "قالب قرارداد/فاکتور"
+    ],
+    "companionDocuments": [
+      {
+        "path": "sales.md",
+        "bytes": 17316,
+        "sha256": "1684046763e57d22e5a2c76bb41954001965b06a39c3459b883f20514892c570"
+      },
+      {
+        "path": "pricing.md",
+        "bytes": 12325,
+        "sha256": "1592873db7133a9d64da2ee8004848e52499284bb5cbd8512804bbbbe44b6b47"
+      },
+      {
+        "path": "packaging.md",
+        "bytes": 9625,
+        "sha256": "df363f40b72f5e2810289beb5f72f662fc4ec5b81daed30db74333810e4d3abb"
+      },
+      {
+        "path": "delivery.md",
+        "bytes": 13208,
+        "sha256": "07aa947742d9d87b6731404b7f4cf4650d22823136168ac79174cbd54c3a4ca8"
+      }
+    ]
+  }
+}
